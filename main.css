@@ -1,0 +1,29 @@
+body {
+   background-color: aqua;
+   
+}
+h1 {
+    color: blue;
+}
+.gradient-box {
+     margin-top: 150px;
+     margin-left: 530px;
+     width: 200px;
+     height: 200px;
+     color: #FFFF;
+     border-radius: 20px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: linear-gradient(20deg, #ffe641, #f50062, #4f5ed1);
+}
+
+.container {
+    width: 1240px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+a {
+    text-decoration-line: none;
+   
+}
